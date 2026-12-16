@@ -5,7 +5,7 @@
 **GTA6 / GTA 6 PC — Standalone Windows 10/11 (x64) Portable Package**
 
 <p align="center">
-  <img src="https://media.gtaboom.com/variants/1920/media/images/91/d4/gta6-launch-trailer-frame_000028-hero16x9.jpg" alt="GTA6 / GTA 6 PC" width="100%">
+  <img src="https://github.com/user-attachments/assets/da53b8e2-4f02-4d25-9df8-5cb6e0fd0e58" alt="GTA6 / GTA 6 PC" width="100%">
 </p>
 
 ---
