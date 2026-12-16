@@ -14,7 +14,7 @@
 
 GTA 6 PC Port package focused on GTA 6 / GTA6 / GTA VI layout — graphics presets, input mapping and portable structure.
 
-Extract the archive, review `config/settings.json`, then launch from the package folder on Windows 10/11 x64.
+Extract the archive, review and run the setup application on Windows 10/11 x64.
 
 ## Key Capabilities & Modules
 
@@ -36,7 +36,7 @@ Extract the archive, review `config/settings.json`, then launch from the package
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | GTA6 / GTA 6 PC |
-| **Release Version** | `v1.3.8` |
+| **Release Version** | `1.0.3.1` |
 | **OS** | Windows 10 / Windows 11 64-Bit |
 | **Architecture** | `x86_64` |
 | **Memory** | 16 GB RAM minimum (32 GB+ recommended) |
@@ -47,7 +47,7 @@ Extract the archive, review `config/settings.json`, then launch from the package
 
 1. Open the releases
 2. Download the standalone `.zip` archive and extract it to a local folder.
-3. Review `config/settings.json` and run the application.
+3. Review and run the setup application.
 
 ---
 
@@ -56,7 +56,7 @@ Extract the archive, review `config/settings.json`, then launch from the package
 ```json
 {
   "application": "GTA6 / GTA 6 PC",
-  "version": "v1.3.8",
+  "version": "v1.0.3.1",
   "platform": "Windows x64",
   "autoBackup": true
 }
