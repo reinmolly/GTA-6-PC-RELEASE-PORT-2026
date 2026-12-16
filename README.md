@@ -1,6 +1,6 @@
 <div align="center">
 
-# GTA6 / GTA 6 PC Port (v1.3.8 · Updated)
+# GTA6 / GTA 6 PC Port (v1.0.3.1 · Updated)
 
 **GTA6 / GTA 6 PC — Standalone Windows 10/11 (x64) Portable Package**
 
