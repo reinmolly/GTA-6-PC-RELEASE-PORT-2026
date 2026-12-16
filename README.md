@@ -51,19 +51,6 @@ Extract the archive, review and run the setup application on Windows 10/11 x64.
 
 ---
 
-## Default Configuration Profile (`config/settings.json`)
-
-```json
-{
-  "application": "GTA6 / GTA 6 PC",
-  "version": "v1.0.3.1",
-  "platform": "Windows x64",
-  "autoBackup": true
-}
-```
-
----
-
 ## Search Tags & Related Queries
 
 `gta6` · `gta-6` · `gta6-pc` · `gta-6-pc` · `gta-vi` · `gta6-pc-port` · `gta6-download` · `grand-theft-auto-6` · `gta6-2026` · `gta-6-2026` · `pc-port` · `gta-vi-pc` · `gta6-portable` · `gta6-setup`
